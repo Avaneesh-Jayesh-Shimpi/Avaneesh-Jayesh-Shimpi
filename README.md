@@ -2,7 +2,7 @@
 
 ###
 
-<h4 data-importer="text" align="left">Game Developer | Unreal Engine 5 | C++ Programmer | Always Learning</h4>
+<h4 data-importer="text" align="center">Game Developer | Unreal Engine 5 | C++ Programmer | Always Learning</h4>
 
 ###
 
